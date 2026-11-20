@@ -1,0 +1,41 @@
+{
+  "name": "dsh-bili-peek",
+  "version": "0.1.0",
+  "description": "只在被调用时才读 B 站的三个工具：搜索、看视频信息、读评论。不登录、不定时、不发评论、不碰浏览器。",
+  "license": "MPL-2.0",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "AI-DISCLOSURE.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZJ929-max/dsh-bili-peek.git"
+  },
+  "homepage": "https://github.com/ZJ929-max/dsh-bili-peek#readme",
+  "bugs": {
+    "url": "https://github.com/ZJ929-max/dsh-bili-peek/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

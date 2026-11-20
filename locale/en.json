@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bilibili read-only peek",
+    "description": "Runs only when called: search Bilibili videos, read a video's description and top comments. No sign-in, no scheduling, no comments posted, no browser opened.",
+    "detail": "docs/DETAIL.md"
+  }
+}

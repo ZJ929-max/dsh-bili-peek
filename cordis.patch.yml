@@ -1,0 +1,4 @@
+# dsh-bili-peek —— 只在你叫它时才动
+- insert:
+    - id: bili-peek
+      name: dsh-bili-peek
