@@ -24,7 +24,7 @@
 ## 安装
 
 ```bash
-dsh plugin --profile <profile> add <this-repo-or-tarball>
+dsh plugin --profile <profile> add git+https://github.com/ZJ929-max/dsh-bili-peek.git
 ```
 
 ## 已知限制
