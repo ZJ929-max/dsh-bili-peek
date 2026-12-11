@@ -1,5 +1,7 @@
 # dsh-bili-peek
 
+> **English:** Read-only Bilibili search / video / comments for DeepSeek Harness.
+
 只在被调用时才读 B 站的三个工具，给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 用。
 
 判断「某个工具/插件值不值得装」时，视频简介往往就是完整的说明与下载地址，热门评论区则集中了踩坑记录——这两样都比看视频本身省时间。
